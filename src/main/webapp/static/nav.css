@@ -1,0 +1,23 @@
+
+.topbar {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    box-sizing: border-box;
+    background: #2f6feb;
+    color: #fff;
+    padding: 14px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+}
+.topbar a {
+    color: #fff;
+    text-decoration: none;
+    margin-left: 16px;
+}
+.topbar a:hover {
+    text-decoration: underline;
+}
